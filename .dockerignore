@@ -1,0 +1,18 @@
+# Git
+.git/
+.gitignore
+
+# Документация (внутри контейнера она не нужна)
+README.md
+
+# Сам Dockerfile (он уже выполнил свою работу при сборке)
+Dockerfile
+
+# Python мусор
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Настройки редактора
+.vscode/
